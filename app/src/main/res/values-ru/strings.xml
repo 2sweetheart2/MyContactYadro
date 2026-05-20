@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyContacts</string>
+    <string name="find_by_name_or_phone">Поиск по имени или номеру</string>
+    <string name="delete_duplicate">Удалить повторяющиеся</string>
+</resources>

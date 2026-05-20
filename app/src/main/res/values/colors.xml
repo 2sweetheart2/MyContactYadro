@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="main">#a4ab8a</color>
+    <color name="top">#727760</color>
+    <color name="second">#adbbaa</color>
+    <color name="second_top">#86989a</color>
+    <color name="black">#FF000000</color>
+    <color name="on_primary">#f8e5c7</color>
+</resources>

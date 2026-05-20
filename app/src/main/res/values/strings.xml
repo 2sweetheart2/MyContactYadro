@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MyContacts</string>
+    <string name="delete_duplicate">Delete duplicate</string>
+    <string name="find_by_name_or_phone">Search by name or number</string>
+</resources>
